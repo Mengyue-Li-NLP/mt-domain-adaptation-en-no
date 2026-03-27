@@ -1,0 +1,23 @@
+.DS_Store
+**/.DS_Store
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.ipynb_checkpoints/
+
+# Large training artifacts
+checkpoints/
+checkpoint-*/
+**/checkpoint-*/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Optional logs / outputs
+logs/
+outputs/
+tmp/
